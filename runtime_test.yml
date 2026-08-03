@@ -1,0 +1,9 @@
+---
+- name: AAP-82307 runtime test
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Wait for sixty seconds
+      ansible.builtin.pause:
+        seconds: 60
